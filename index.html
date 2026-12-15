@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O Lavita Lounge · Başakşehir | Menü, Kahve, Tatlı ve Nargile</title>
+  <meta name="description" content="O Lavita Lounge, Başakşehir. Kahvaltıdan ana yemeklere, kahveden el yapımı tatlılara ve nargileye kadar menünün tamamı güncel fiyatlarıyla burada. Tatlılarımızı gerçekçi 3D deneyimde katman katman inceleyin.">
+  <meta name="theme-color" content="#e9cfbc">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="O Lavita Lounge">
+  <meta property="og:title" content="O Lavita Lounge · Başakşehir">
+  <meta property="og:description" content="Menünün tamamı, güncel fiyatlar ve tatlılarımız için 3D deneyim.">
+  <meta property="og:image" content="og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "O Lavita Lounge",
+    "image": "og.jpg",
+    "telephone": "+90 501 249 49 04",
+    "address": { "@type": "PostalAddress", "streetAddress": "Kayabaşı Mah. Tınaztepe Cad. No: 3 HF", "postalCode": "34494", "addressLocality": "Başakşehir", "addressRegion": "İstanbul", "addressCountry": "TR" },
+    "sameAs": ["https://www.instagram.com/olavitabasaksehir/"],
+    "hasMenu": "#menu",
+    "servesCuisine": ["Kahvaltı", "Kahve", "Tatlı", "Burger", "Pizza", "Makarna"],
+    "currenciesAccepted": "TRY"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="veri/menu.json?v=20261214b" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/site.css?v=20261214a">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="atla" href="#menu" data-t="atla">Menüye geç</a>
+
+  <!-- simgeler -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.6a9.3 9.3 0 0 0-8 14l-1.2 4.6 4.7-1.2A9.3 9.3 0 1 0 12 2.6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4 0 .6.5.9 1.1 1.6 1.9 2.2.6.4 1 .6 1.3.7.2.1.4 0 .5-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.4 0 .3 0 1-.5 1.5-.4.5-1.3.9-2 .9-.8 0-2.3-.4-4-1.8-1.5-1.3-2.7-3-3.1-4.1-.4-1.200-.1-2.300.3-2.900z" fill="currentColor"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-konum" viewBox="0 0 24 24"><path d="M12 21.2s-6.6-5.6-6.6-11a6.6 6.6 0 1 1 13.2 0c0 5.4-6.6 11-6.6 11z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10.2" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6.6 3.6h2.6l1.4 4-2 1.4a11 11 0 0 0 6.4 6.4l1.4-2 4 1.4v2.6c0 1.1-.9 2-2 2A15.8 15.8 0 0 1 4.6 5.6c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ara" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.4 15.4 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-kapat" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kup" viewBox="0 0 24 24"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4z M4 7.4l8 4.6 8-4.6M12 12v9.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.6V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-alev" viewBox="0 0 24 24"><path d="M12 21c-3.6 0-6-2.5-6-5.8 0-3.6 3-5.3 3.6-9.2 2.4 1.4 3.4 3.4 3.4 5.2.9-.6 1.5-1.6 1.6-2.8 1.8 1.6 3.4 3.8 3.4 6.8 0 3.3-2.4 5.8-6 5.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="ust">
+    <a class="marka" href="#ust" aria-label="O Lavita Lounge">
+      <span class="marka-ad">O Lavita</span>
+      <span class="marka-alt">Lounge</span>
+    </a>
+    <nav class="ust-nav" aria-label="Bölümler" data-t-aria="bolumler">
+      <a href="#menu" data-t="navMenu">Menü</a>
+      <a href="#tatli-3d" data-t="nav3d">3D Tatlılar</a>
+      <a href="fincanlar/" data-t="navFincan">Fincanlar</a>
+      <a href="#ziyaret" data-t="navZiyaret">Ziyaret</a>
+    </nav>
+    <div class="ust-sag">
+      <nav class="dil" aria-label="Dil" data-t-aria="dilSecimi">
+        <button type="button" data-dil="tr" lang="tr">TR</button>
+        <button type="button" data-dil="en" lang="en">EN</button>
+        <button type="button" data-dil="ar" lang="ar">ع</button>
+      </nav>
+      <a class="ust-wa" data-wa href="https://wa.me/905012494904" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg><span data-t="yazin">Bize yazın</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- açılış -->
+    <section class="kapak" aria-labelledby="kapak-baslik">
+      <div class="kapak-medya">
+        <video class="kapak-video" muted loop playsinline autoplay preload="metadata" poster="gorseller/mekan/tanitim.webp" aria-hidden="true">
+          <source src="gorseller/mekan/tanitim.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="kapak-yazi">
+        <p class="ust-baslik"><svg aria-hidden="true"><use href="#i-konum"/></svg><span data-t="konumKisa">Başakşehir · İstanbul</span></p>
+        <h1 id="kapak-baslik"><span class="h1-ana">O Lavita</span> <span class="h1-alt">Lounge</span></h1>
+        <p class="kapak-alt" data-t="kapakAlt">Güne kahvaltıyla başlayın, kahveyle mola verin, akşamı el yapımı bir tatlı ve nargileyle tamamlayın.</p>
+        <div class="kapak-dugmeler">
+          <a class="dugme koyu" href="#menu"><span data-t="menuyuGor">Menüyü keşfet</span><svg aria-hidden="true"><use href="#i-ok"/></svg></a>
+          <a class="dugme cizgili" data-wa href="https://wa.me/905012494904" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+        </div>
+        <nav class="kapak-kisayol" aria-label="Menüye hızlı geçiş" data-t-aria="kisayolEtiket"><ul></ul></nav>
+        <dl class="kapak-sayilar">
+          <div><dt data-t="sayiMenu">menü</dt><dd class="sayi-menu">5</dd></div>
+          <div><dt data-t="sayiUrun">lezzet</dt><dd class="sayi-urun">311</dd></div>
+          <div><dt data-t="sayi3d">tatlı 3D'de</dt><dd class="sayi-3d">19</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- menü -->
+    <section class="menu" id="menu" aria-labelledby="menu-baslik">
+      <header class="bolum-ust">
+        <p class="ust-baslik" data-t="menuUst">Menümüz</p>
+        <h2 id="menu-baslik" data-t="menuBaslik">Ne arzu edersiniz?</h2>
+        <p class="bolum-not"><span data-t="kdv">Fiyatlarımıza KDV dahildir.</span> <span class="fiyat-tarih"></span></p>
+      </header>
+
+      <div class="menu-secim" role="tablist" aria-labelledby="menu-baslik"></div>
+
+      <div class="menu-cubuk">
+        <div class="menu-cubuk-ic">
+          <div class="arama">
+            <svg aria-hidden="true"><use href="#i-ara"/></svg>
+            <label class="gizli" for="arama" data-t="aramaEtiket">Menüde ara</label>
+            <input id="arama" type="search" autocomplete="off" enterkeyhint="search" data-t-ph="aramaYer" placeholder="Ara: latte, burger, tiramisu…">
+            <button type="button" class="arama-temizle" hidden data-t-aria="temizle" aria-label="Temizle"><svg aria-hidden="true"><use href="#i-kapat"/></svg></button>
+          </div>
+          <nav class="kategoriler" aria-label="Kategoriler" data-t-aria="kategoriler"></nav>
+        </div>
+      </div>
+
+      <div class="menu-govde" aria-live="polite"></div>
+      <noscript><p class="bolum-not" style="padding: 24px var(--kenar)">Menüyü görmek için JavaScript'i açın.</p></noscript>
+    </section>
+
+    <!-- 3D tatlı tanıtımı -->
+    <section class="tatli-3d" id="tatli-3d" aria-labelledby="tatli-3d-baslik">
+      <div class="tatli-3d-yazi">
+        <p class="ust-baslik"><svg aria-hidden="true"><use href="#i-kup"/></svg><span data-t="yeni3d">3D deneyim</span></p>
+        <h2 id="tatli-3d-baslik" data-t="tatli3dBaslik">Tatlılarımız, katman katman.</h2>
+        <p class="tatli-3d-alt" data-t="tatli3dAlt">Her el yapımı tatlıyı kendi fotoğrafından hazırlanan gerçekçi 3D sahnede açın; çevirin, yakından bakın, katmanlarını tek tek keşfedin.</p>
+        <div class="kapak-dugmeler">
+          <button type="button" class="dugme acik" data-giris-3d><svg aria-hidden="true"><use href="#i-kup"/></svg><span data-t="girisDugme">3D deneyimi başlat</span></button>
+          <a class="dugme cizgili acik-cizgi" href="#menu" data-menu-git="tatli"><span data-t="tatliMenusu">Tatlı menüsü</span><svg aria-hidden="true"><use href="#i-ok"/></svg></a>
+        </div>
+      </div>
+      <div class="giris-sahne" aria-hidden="true">
+        <div class="giris-yigin"></div>
+      </div>
+    </section>
+
+    <!-- ziyaret -->
+    <section class="ziyaret" id="ziyaret" aria-labelledby="ziyaret-baslik">
+      <figure class="ziyaret-foto">
+        <img src="gorseller/mekan/ic-mekan.webp" alt="O Lavita Lounge iç mekân" data-t-alt="icMekanAlt" loading="lazy" decoding="async" width="768" height="1024">
+      </figure>
+      <div class="ziyaret-bilgi">
+        <p class="ust-baslik" data-t="ziyaretUst">Ziyaret</p>
+        <h2 id="ziyaret-baslik" data-t="ziyaretBaslik">Sizi bekliyoruz.</h2>
+        <ul class="iletisim">
+          <li>
+            <svg aria-hidden="true"><use href="#i-konum"/></svg>
+            <div>
+              <h3 data-t="konum">Konum</h3>
+              <address class="adres">Kayabaşı Mah. Tınaztepe Cad. No: 3 HF<br>34494 Başakşehir / İstanbul</address>
+              <p class="iletisim-eylem">
+                <a class="dugme koyu kucuk" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=O%20La%20Vita%20Lounge%20Ba%C5%9Fak%C5%9Fehir"><span data-t="yolTarifi">Yol tarifi al</span></a>
+                <a class="dugme cizgili kucuk" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=O%20La%20Vita%20Lounge%20Ba%C5%9Fak%C5%9Fehir"><span data-t="haritadaAc">Haritada aç</span></a>
+              </p>
+            </div>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>
+            <div>
+              <h3>WhatsApp</h3>
+              <p><a class="bag" data-wa href="https://wa.me/905012494904" target="_blank" rel="noopener" dir="ltr">0501 249 49 04</a></p>
+              <p class="iletisim-not" data-t="waNot">Sorularınız ve özel istekleriniz için bize yazın.</p>
+            </div>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-tel"/></svg>
+            <div>
+              <h3 data-t="telefon">Telefon</h3>
+              <p><a class="bag" href="tel:+905012494904" dir="ltr">0501 249 49 04</a></p>
+            </div>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-ig"/></svg>
+            <div>
+              <h3>Instagram</h3>
+              <p><a class="bag" href="https://www.instagram.com/olavitabasaksehir/" target="_blank" rel="noopener" dir="ltr">@olavitabasaksehir</a></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="harita">
+        <iframe title="O Lavita Lounge harita" data-t-title="haritaBaslik" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=O%20La%20Vita%20Lounge%20Ba%C5%9Fak%C5%9Fehir&amp;z=15&amp;output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="alt-ust">
+      <div>
+        <p class="alt-marka"><span>O Lavita</span> <small>Lounge</small></p>
+        <p class="alt-not" data-t="altSlogan">Başakşehir'de kahve, lezzet ve keyif.</p>
+      </div>
+      <nav class="alt-nav" aria-label="Alt menü" data-t-aria="altMenu">
+        <a href="#menu" data-t="navMenu">Menü</a>
+        <a href="#tatli-3d" data-t="nav3d">3D Tatlılar</a>
+        <a href="fincanlar/" data-t="navFincan">Fincanlar</a>
+        <a href="#ziyaret" data-t="navZiyaret">Ziyaret</a>
+      </nav>
+      <div class="alt-sosyal">
+        <a data-wa href="https://wa.me/905012494904" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a href="https://www.instagram.com/olavitabasaksehir/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+        <a href="tel:+905012494904" data-t-aria="telefon" aria-label="Telefon"><svg aria-hidden="true"><use href="#i-tel"/></svg></a>
+      </div>
+    </div>
+    <div class="alt-alt">
+      <p><span data-t="kdv">Fiyatlarımıza KDV dahildir.</span> <span class="fiyat-tarih"></span> <span data-t="gorselNot">Ürün görselleri temsilidir.</span></p>
+      <p>© <span class="yil">2026</span> O Lavita Lounge</p>
+    </div>
+  </footer>
+
+  <a class="wa-yuzen" data-wa href="https://wa.me/905012494904" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- ürün ayrıntısı -->
+  <dialog class="urun-pencere" aria-labelledby="urun-ad">
+    <div class="urun-pencere-ic">
+      <button type="button" class="urun-kapat" data-t-aria="kapat" aria-label="Kapat"><svg aria-hidden="true"><use href="#i-kapat"/></svg></button>
+      <figure class="urun-foto"><img alt="" decoding="async"></figure>
+      <div class="urun-galeri"></div>
+      <div class="urun-govde">
+        <p class="urun-kategori"></p>
+        <div class="urun-baslik">
+          <h2 id="urun-ad" class="urun-ad"></h2>
+          <p class="urun-fiyat"></p>
+        </div>
+        <p class="urun-aciklama"></p>
+        <p class="urun-icerik" hidden></p>
+        <div class="urun-cesit" hidden></div>
+        <ul class="urun-bilgi"></ul>
+        <div class="urun-eylem"></div>
+        <div class="urun-oneri" hidden>
+          <h3 data-t="yanina">Yanına iyi gider</h3>
+          <ul></ul>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 3D deneyim alanı: yalnızca bir tatlının "3D deneyim" düğmesiyle açılır -->
+  <div class="deneyim" role="dialog" aria-modal="true" aria-labelledby="deneyim-ad" hidden>
+    <div class="deneyim-zemin" aria-hidden="true"></div>
+    <canvas class="deneyim-tuval" aria-hidden="true"></canvas>
+    <svg class="deneyim-cizgi" aria-hidden="true"></svg>
+    <div class="deneyim-etiketler" aria-hidden="true"></div>
+    <img class="deneyim-foto" alt="" aria-hidden="true">
+    <p class="deneyim-yan sol" aria-hidden="true" data-t="yanSol">Menüdeki hali</p>
+    <p class="deneyim-yan sag" aria-hidden="true" data-t="yanSag">Katman katman</p>
+    <span class="deneyim-ayrac" aria-hidden="true"></span>
+
+    <div class="deneyim-ust">
+      <div class="deneyim-baslik">
+        <h2 id="deneyim-ad" class="deneyim-ad"></h2>
+        <p class="deneyim-fiyat"></p>
+      </div>
+      <button type="button" class="deneyim-kapat" data-t-aria="kapat" aria-label="Kapat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+
+    <button type="button" class="deneyim-gec onceki" data-t-aria="onceki" aria-label="Önceki tatlı">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button type="button" class="deneyim-gec sonraki" data-t-aria="sonraki" aria-label="Sonraki tatlı">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <p class="deneyim-ipucu">Sürükleyip çevirin · Katmana dokunun</p>
+    <p class="deneyim-durum" role="status"></p>
+
+    <div class="deneyim-alt">
+      <h3 id="katman-baslik" class="katman-baslik" data-t="katmanlar">Katmanlar</h3>
+      <ol class="katman-listesi" aria-labelledby="katman-baslik"></ol>
+    </div>
+  </div>
+
+  <script type="module" src="js/uygulama.js?v=20261214b"></script>
+</body>
+</html>

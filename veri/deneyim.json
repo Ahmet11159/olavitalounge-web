@@ -1,0 +1,3145 @@
+{
+ "sufle": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/sufle/p0.webp",
+    "kutu": [
+     242,
+     201,
+     339,
+     222
+    ],
+    "capa": [
+     400,
+     286
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Frambuaz",
+     "en": "Raspberries",
+     "ar": "توت العليق"
+    },
+    "ileri": 1,
+    "alan": 13472
+   },
+   {
+    "dosya": "gorseller/deneyim/sufle/p1.webp",
+    "kutu": [
+     251,
+     152,
+     278,
+     137
+    ],
+    "capa": [
+     378,
+     213
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Krema ve çikolata sos",
+     "en": "Cream with chocolate drizzle",
+     "ar": "كريمة مع صلصة الشوكولاتة"
+    },
+    "alan": 22912
+   },
+   {
+    "dosya": "gorseller/deneyim/sufle/p2.webp",
+    "kutu": [
+     68,
+     96,
+     634,
+     348
+    ],
+    "capa": [
+     400,
+     314
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Akışkan çikolatalı sufle",
+     "en": "Molten chocolate soufflé",
+     "ar": "سوفليه الشوكولاتة السائلة"
+    },
+    "zemin": true,
+    "alan": 10144
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/sufle/renk.webp?v=004871bd",
+   "harita": "gorseller/deneyim/sufle/harita.webp?v=e93a90f2",
+   "normal": "gorseller/deneyim/sufle/normal.webp?v=18b5789b",
+   "boyut": [
+    945,
+    726
+   ],
+   "kirp": [
+    228,
+    127,
+    315,
+    242
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Krema ve çikolata sos",
+      "en": "Cream with chocolate drizzle",
+      "ar": "كريمة مع صلصة الشوكولاتة"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5111,
+      0.2149,
+      0.8255
+     ],
+     "alan": 0.5408
+    },
+    {
+     "ad": {
+      "tr": "Frambuaz",
+      "en": "Raspberries",
+      "ar": "توت العليق"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5556,
+      0.6033,
+      0.7763
+     ],
+     "alan": 0.3084
+    },
+    {
+     "ad": {
+      "tr": "Akışkan çikolatalı sufle",
+      "en": "Molten chocolate soufflé",
+      "ar": "سوفليه الشوكولاتة السائلة"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4984,
+      0.7314,
+      0.5571
+     ],
+     "alan": 0.1355
+    }
+   ]
+  }
+ },
+ "magnolya": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/magnolya/p0.webp",
+    "kutu": [
+     225,
+     28,
+     100,
+     136
+    ],
+    "capa": [
+     272,
+     97
+    ],
+    "kat": 4,
+    "ad": {
+     "tr": "Gofret çubuk",
+     "en": "Wafer roll",
+     "ar": "رقاقة ويفر"
+    },
+    "alan": 3664
+   },
+   {
+    "dosya": "gorseller/deneyim/magnolya/p1.webp",
+    "kutu": [
+     325,
+     109,
+     161,
+     97
+    ],
+    "capa": [
+     392,
+     161
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Taze çilek",
+     "en": "Fresh strawberries",
+     "ar": "فراولة طازجة"
+    },
+    "alan": 8304
+   },
+   {
+    "dosya": "gorseller/deneyim/magnolya/p2.webp",
+    "kutu": [
+     225,
+     28,
+     288,
+     193
+    ],
+    "capa": [
+     376,
+     166
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Bisküvi kırıntısı",
+     "en": "Biscuit crumbs",
+     "ar": "فتات البسكويت"
+    },
+    "alan": 14448
+   },
+   {
+    "dosya": "gorseller/deneyim/magnolya/p3.webp",
+    "kutu": [
+     249,
+     202,
+     264,
+     272
+    ],
+    "capa": [
+     382,
+     252
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Magnolya kreması ve çilek",
+     "en": "Magnolia cream with strawberries",
+     "ar": "كريمة الماغنوليا مع الفراولة"
+    },
+    "zemin": true,
+    "alan": 17600
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/magnolya/renk.webp?v=6b47abdb",
+   "harita": "gorseller/deneyim/magnolya/harita.webp?v=b36b2b33",
+   "normal": "gorseller/deneyim/magnolya/normal.webp?v=64894bfa",
+   "boyut": [
+    1032,
+    1506
+   ],
+   "kirp": [
+    197,
+    0,
+    344,
+    502
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Gofret çubuk",
+      "en": "Wafer roll",
+      "ar": "رقاقة ويفر"
+     },
+     "adet": 1,
+     "kat": 4,
+     "capa": [
+      0.2122,
+      0.1932,
+      0.7717
+     ],
+     "alan": 0.0638
+    },
+    {
+     "ad": {
+      "tr": "Taze çilek",
+      "en": "Fresh strawberries",
+      "ar": "فراولة طازجة"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.4942,
+      0.3287,
+      0.8967
+     ],
+     "alan": 0.1441
+    },
+    {
+     "ad": {
+      "tr": "Bisküvi kırıntısı",
+      "en": "Biscuit crumbs",
+      "ar": "فتات البسكويت"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.3023,
+      0.3705,
+      0.783
+     ],
+     "alan": 0.2557
+    },
+    {
+     "ad": {
+      "tr": "Magnolya kreması ve çilek",
+      "en": "Magnolia cream with strawberries",
+      "ar": "كريمة الماغنوليا مع الفراولة"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5436,
+      0.5199,
+      0.9048
+     ],
+     "alan": 0.3037
+    }
+   ]
+  }
+ },
+ "waffle": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/waffle/p0.webp",
+    "kutu": [
+     77,
+     127,
+     593,
+     145
+    ],
+    "capa": [
+     372,
+     199
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Çilek, kivi, muz ve damla çikolata",
+     "en": "Strawberry, kiwi, banana and chocolate chips",
+     "ar": "فراولة وكيوي وموز ورقائق شوكولاتة"
+    },
+    "alan": 58560
+   },
+   {
+    "dosya": "gorseller/deneyim/waffle/p1.webp",
+    "kutu": [
+     77,
+     229,
+     607,
+     89
+    ],
+    "capa": [
+     314,
+     275
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Sütlü çikolata sos",
+     "en": "Milk chocolate sauce",
+     "ar": "صلصة شوكولاتة بالحليب"
+    },
+    "alan": 20448
+   },
+   {
+    "dosya": "gorseller/deneyim/waffle/p2.webp",
+    "kutu": [
+     0,
+     141,
+     768,
+     371
+    ],
+    "capa": [
+     363,
+     264
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Çıtır waffle",
+     "en": "Crispy waffle",
+     "ar": "وافل مقرمش"
+    },
+    "zemin": true,
+    "alan": 51616
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/waffle/renk.webp?v=f92027db",
+   "harita": "gorseller/deneyim/waffle/harita.webp?v=938778aa",
+   "normal": "gorseller/deneyim/waffle/normal.webp?v=9e70b59c",
+   "boyut": [
+    1600,
+    728
+   ],
+   "kirp": [
+    6,
+    81,
+    714,
+    325
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Çilek, kivi, muz ve damla çikolata",
+      "en": "Strawberry, kiwi, banana and chocolate chips",
+      "ar": "فراولة وكيوي وموز ورقائق شوكولاتة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5042,
+      0.3538,
+      0.7487
+     ],
+     "alan": 0.541
+    },
+    {
+     "ad": {
+      "tr": "Sütlü çikolata sos",
+      "en": "Milk chocolate sauce",
+      "ar": "صلصة شوكولاتة بالحليب"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4244,
+      0.6369,
+      0.7686
+     ],
+     "alan": 0.1916
+    },
+    {
+     "ad": {
+      "tr": "Çıtır waffle",
+      "en": "Crispy waffle",
+      "ar": "وافل مقرمش"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.57,
+      0.7015,
+      0.5767
+     ],
+     "alan": 0.2112
+    }
+   ]
+  }
+ },
+ "olavita-browni": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/olavita-browni/p0.webp",
+    "kutu": [
+     115,
+     77,
+     532,
+     244
+    ],
+    "capa": [
+     371,
+     212
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Taze çilek",
+     "en": "Fresh strawberries",
+     "ar": "فراولة طازجة"
+    },
+    "alan": 27472
+   },
+   {
+    "dosya": "gorseller/deneyim/olavita-browni/p1.webp",
+    "kutu": [
+     0,
+     74,
+     768,
+     408
+    ],
+    "capa": [
+     382,
+     292
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Islak browni, krem şanti ve sütlü çikolata sos",
+     "en": "Fudgy brownie, whipped cream and milk chocolate sauce",
+     "ar": "براوني رطب مع كريمة مخفوقة وصلصة شوكولاتة بالحليب"
+    },
+    "zemin": true,
+    "alan": 203136
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/olavita-browni/renk.webp?v=ed4cbe97",
+   "harita": "gorseller/deneyim/olavita-browni/harita.webp?v=3101d112",
+   "normal": "gorseller/deneyim/olavita-browni/normal.webp?v=785bd5b2",
+   "boyut": [
+    1600,
+    1074
+   ],
+   "kirp": [
+    65,
+    40,
+    633,
+    425
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Taze çilek",
+      "en": "Fresh strawberries",
+      "ar": "فراولة طازجة"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4787,
+      0.3576,
+      0.7974
+     ],
+     "alan": 0.1863
+    },
+    {
+     "ad": {
+      "tr": "Islak browni, krem şanti ve sütlü çikolata sos",
+      "en": "Fudgy brownie, whipped cream and milk chocolate sauce",
+      "ar": "براوني رطب مع كريمة مخفوقة وصلصة شوكولاتة بالحليب"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4155,
+      0.7553,
+      0.5805
+     ],
+     "alan": 0.8133
+    }
+   ]
+  }
+ },
+ "san-sebastian": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "ust",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/san-sebastian/p0.webp",
+    "kutu": [
+     233,
+     149,
+     238,
+     211
+    ],
+    "capa": [
+     347,
+     287
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Antep fıstığı",
+     "en": "Pistachio",
+     "ar": "فستق حلبي"
+    },
+    "alan": 176
+   },
+   {
+    "dosya": "gorseller/deneyim/san-sebastian/p1.webp",
+    "kutu": [
+     226,
+     99,
+     281,
+     275
+    ],
+    "capa": [
+     372,
+     254
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Sütlü çikolata sos",
+     "en": "Milk chocolate sauce",
+     "ar": "صلصة شوكولاتة بالحليب"
+    },
+    "alan": 13568
+   },
+   {
+    "dosya": "gorseller/deneyim/san-sebastian/p2.webp",
+    "kutu": [
+     222,
+     100,
+     287,
+     281
+    ],
+    "capa": [
+     378,
+     252
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Yanık cheesecake",
+     "en": "Burnt basque cheesecake",
+     "ar": "تشيز كيك محروق"
+    },
+    "alan": 24624
+   },
+   {
+    "dosya": "gorseller/deneyim/san-sebastian/p3.webp",
+    "kutu": [
+     185,
+     100,
+     428,
+     365
+    ],
+    "capa": [
+     370,
+     287
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Servis tabağı",
+     "en": "Serving plate",
+     "ar": "طبق التقديم"
+    },
+    "zemin": true,
+    "alan": 47840
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/san-sebastian/renk.webp?v=fa7465f4",
+   "harita": "gorseller/deneyim/san-sebastian/harita.webp?v=b492c089",
+   "normal": "gorseller/deneyim/san-sebastian/normal.webp?v=99e9ab1f",
+   "boyut": [
+    939,
+    921
+   ],
+   "kirp": [
+    210,
+    83,
+    313,
+    307
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Antep fıstığı",
+      "en": "Pistachio",
+      "ar": "فستق حلبي"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5112,
+      0.6124,
+      0.9527
+     ],
+     "alan": 0.0079
+    },
+    {
+     "ad": {
+      "tr": "Sütlü çikolata sos",
+      "en": "Milk chocolate sauce",
+      "ar": "صلصة شوكولاتة بالحليب"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5367,
+      0.5668,
+      0.8524
+     ],
+     "alan": 0.3994
+    },
+    {
+     "ad": {
+      "tr": "Yanık cheesecake",
+      "en": "Burnt basque cheesecake",
+      "ar": "تشيز كيك محروق"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4728,
+      0.5668,
+      0.7677
+     ],
+     "alan": 0.5902
+    },
+    {
+     "ad": {
+      "tr": "Servis tabağı",
+      "en": "Serving plate",
+      "ar": "طبق التقديم"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.0639,
+      0.8534,
+      0.7307
+     ],
+     "alan": 0.0035
+    }
+   ]
+  }
+ },
+ "meyve-tabagi": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/meyve-tabagi/p0.webp",
+    "kutu": [
+     273,
+     126,
+     193,
+     214
+    ],
+    "capa": [
+     378,
+     223
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Taze çilek",
+     "en": "Fresh strawberries",
+     "ar": "فراولة طازجة"
+    },
+    "ileri": 1,
+    "alan": 7648
+   },
+   {
+    "dosya": "gorseller/deneyim/meyve-tabagi/p1.webp",
+    "kutu": [
+     262,
+     22,
+     250,
+     258
+    ],
+    "capa": [
+     384,
+     175
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Ananas tacı ve muz",
+     "en": "Pineapple crown with banana",
+     "ar": "تاج الأناناس مع الموز"
+    },
+    "alan": 22080
+   },
+   {
+    "dosya": "gorseller/deneyim/meyve-tabagi/p2.webp",
+    "kutu": [
+     176,
+     5,
+     404,
+     491
+    ],
+    "capa": [
+     377,
+     369
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Ananas, kivi, elma ve kavun",
+     "en": "Pineapple, kiwi, apple and melon",
+     "ar": "أناناس وكيوي وتفاح وشمام"
+    },
+    "zemin": true,
+    "alan": 76464
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/meyve-tabagi/renk.webp?v=e8ee20b2",
+   "harita": "gorseller/deneyim/meyve-tabagi/harita.webp?v=46064c11",
+   "normal": "gorseller/deneyim/meyve-tabagi/normal.webp?v=c30de450",
+   "boyut": [
+    1308,
+    1473
+   ],
+   "kirp": [
+    151,
+    0,
+    436,
+    491
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Taze çilek",
+      "en": "Fresh strawberries",
+      "ar": "فراولة طازجة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5183,
+      0.4969,
+      0.979
+     ],
+     "alan": 0.0889
+    },
+    {
+     "ad": {
+      "tr": "Ananas tacı ve muz",
+      "en": "Pineapple crown with banana",
+      "ar": "تاج الأناناس مع الموز"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5872,
+      0.2994,
+      0.9148
+     ],
+     "alan": 0.2646
+    },
+    {
+     "ad": {
+      "tr": "Ananas, kivi, elma ve kavun",
+      "en": "Pineapple, kiwi, apple and melon",
+      "ar": "أناناس وكيوي وتفاح وشمام"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.3693,
+      0.7352,
+      0.3935
+     ],
+     "alan": 0.6355
+    }
+   ]
+  }
+ },
+ "firin-sutlac": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/firin-sutlac/p0.webp",
+    "kutu": [
+     273,
+     130,
+     237,
+     119
+    ],
+    "capa": [
+     393,
+     188
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Fındık kırığı",
+     "en": "Crushed hazelnuts",
+     "ar": "بندق مجروش"
+    },
+    "alan": 18736
+   },
+   {
+    "dosya": "gorseller/deneyim/firin-sutlac/p1.webp",
+    "kutu": [
+     204,
+     101,
+     391,
+     146
+    ],
+    "capa": [
+     403,
+     160
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Fırında kızarmış sütlaç",
+     "en": "Oven-browned rice pudding",
+     "ar": "أرز بالحليب محمر بالفرن"
+    },
+    "alan": 22080
+   },
+   {
+    "dosya": "gorseller/deneyim/firin-sutlac/p2.webp",
+    "kutu": [
+     0,
+     88,
+     612,
+     414
+    ],
+    "capa": [
+     293,
+     320
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Toprak güveçte sütlaç",
+     "en": "Rice pudding in a clay pot",
+     "ar": "أرز بالحليب في قدر فخاري"
+    },
+    "zemin": true,
+    "alan": 153200
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/firin-sutlac/renk.webp?v=b0cc800e",
+   "harita": "gorseller/deneyim/firin-sutlac/harita.webp?v=255aed1d",
+   "normal": "gorseller/deneyim/firin-sutlac/normal.webp?v=b43432c4",
+   "boyut": [
+    1470,
+    1113
+   ],
+   "kirp": [
+    150,
+    61,
+    490,
+    371
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Fındık kırığı",
+      "en": "Crushed hazelnuts",
+      "ar": "بندق مجروش"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.4959,
+      0.345,
+      0.5347
+     ],
+     "alan": 0.1762
+    },
+    {
+     "ad": {
+      "tr": "Fırında kızarmış sütlaç",
+      "en": "Oven-browned rice pudding",
+      "ar": "أرز بالحليب محمر بالفرن"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5327,
+      0.1563,
+      0.0065
+     ],
+     "alan": 0.213
+    },
+    {
+     "ad": {
+      "tr": "Toprak güveçte sütlaç",
+      "en": "Rice pudding in a clay pot",
+      "ar": "أرز بالحليب في قدر فخاري"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4878,
+      0.7035,
+      0.8532
+     ],
+     "alan": 0.6099
+    }
+   ]
+  }
+ },
+ "marlenka": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/marlenka/p0.webp",
+    "kutu": [
+     190,
+     75,
+     396,
+     164
+    ],
+    "capa": [
+     410,
+     171
+    ],
+    "kat": 5,
+    "ad": {
+     "tr": "Ceviz kırıntısı ve karamel",
+     "en": "Walnut crumbs and caramel",
+     "ar": "فتات الجوز والكراميل"
+    },
+    "alan": 30800
+   },
+   {
+    "dosya": "gorseller/deneyim/marlenka/p1.webp",
+    "kutu": [
+     190,
+     203,
+     396,
+     73
+    ],
+    "capa": [
+     395,
+     236
+    ],
+    "kat": 4,
+    "ad": {
+     "tr": "Ballı kek ve karamelli krema",
+     "en": "Honey sponge and caramel cream",
+     "ar": "كعكة العسل وكريمة الكراميل"
+    },
+    "grup": "marlenka_kat",
+    "alan": 12672,
+    "yuz": {
+     "dosya": "gorseller/deneyim/marlenka/y1.webp",
+     "kutu": [
+      201,
+      78,
+      367,
+      161
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/marlenka/p2.webp",
+    "kutu": [
+     190,
+     234,
+     396,
+     69
+    ],
+    "capa": [
+     371,
+     267
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Ballı kek ve karamelli krema",
+     "en": "Honey sponge and caramel cream",
+     "ar": "كعكة العسل وكريمة الكراميل"
+    },
+    "grup": "marlenka_kat",
+    "alan": 10224,
+    "yuz": {
+     "dosya": "gorseller/deneyim/marlenka/y2.webp",
+     "kutu": [
+      197,
+      110,
+      371,
+      166
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/marlenka/p3.webp",
+    "kutu": [
+     190,
+     252,
+     396,
+     68
+    ],
+    "capa": [
+     376,
+     290
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Ballı kek ve karamelli krema",
+     "en": "Honey sponge and caramel cream",
+     "ar": "كعكة العسل وكريمة الكراميل"
+    },
+    "grup": "marlenka_kat",
+    "alan": 6624,
+    "yuz": {
+     "dosya": "gorseller/deneyim/marlenka/y3.webp",
+     "kutu": [
+      197,
+      139,
+      365,
+      164
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/marlenka/p4.webp",
+    "kutu": [
+     198,
+     273,
+     388,
+     75
+    ],
+    "capa": [
+     375,
+     309
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Ballı kek ve karamelli krema",
+     "en": "Honey sponge and caramel cream",
+     "ar": "كعكة العسل وكريمة الكراميل"
+    },
+    "grup": "marlenka_kat",
+    "alan": 7872,
+    "yuz": {
+     "dosya": "gorseller/deneyim/marlenka/y4.webp",
+     "kutu": [
+      198,
+      157,
+      359,
+      177
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/marlenka/p5.webp",
+    "kutu": [
+     111,
+     157,
+     525,
+     309
+    ],
+    "capa": [
+     403,
+     345
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Ballı kek ve karamelli krema",
+     "en": "Honey sponge and caramel cream",
+     "ar": "كعكة العسل وكريمة الكراميل"
+    },
+    "grup": "marlenka_kat",
+    "zemin": true,
+    "alan": 18896,
+    "yuz": {
+     "dosya": "gorseller/deneyim/marlenka/y5.webp",
+     "kutu": [
+      202,
+      180,
+      357,
+      189
+     ]
+    }
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/marlenka/renk.webp?v=c4222e9a",
+   "harita": "gorseller/deneyim/marlenka/harita.webp?v=f75be43f",
+   "normal": "gorseller/deneyim/marlenka/normal.webp?v=ef9b3dc6",
+   "boyut": [
+    1251,
+    1020
+   ],
+   "kirp": [
+    176,
+    53,
+    417,
+    340
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Ceviz kırıntısı ve karamel",
+      "en": "Walnut crumbs and caramel",
+      "ar": "فتات الجوز والكراميل"
+     },
+     "adet": 1,
+     "kat": 5,
+     "capa": [
+      0.5492,
+      0.3,
+      0.3856
+     ],
+     "alan": 0.3697
+    },
+    {
+     "ad": {
+      "tr": "Ballı kek ve karamelli krema",
+      "en": "Honey sponge and caramel cream",
+      "ar": "كعكة العسل وكريمة الكراميل"
+     },
+     "adet": 5,
+     "kat": 4,
+     "capa": [
+      0.3909,
+      0.6794,
+      0.7124
+     ],
+     "alan": 0.6283
+    }
+   ]
+  }
+ },
+ "dubai-cikolatasi": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/dubai-cikolatasi/p0.webp",
+    "kutu": [
+     230,
+     244,
+     257,
+     56
+    ],
+    "capa": [
+     336,
+     269
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Fıstıklı kadayıf dolgu",
+     "en": "Pistachio kadayif filling",
+     "ar": "حشوة الكنافة بالفستق"
+    },
+    "alan": 2688
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-cikolatasi/p1.webp",
+    "kutu": [
+     194,
+     109,
+     494,
+     158
+    ],
+    "capa": [
+     427,
+     198
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Sütlü çikolata kabuk",
+     "en": "Milk chocolate shell",
+     "ar": "غلاف شوكولاتة بالحليب"
+    },
+    "alan": 47648
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-cikolatasi/p2.webp",
+    "kutu": [
+     149,
+     241,
+     542,
+     193
+    ],
+    "capa": [
+     413,
+     324
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "İkinci tablet",
+     "en": "Second bar",
+     "ar": "اللوح الثاني"
+    },
+    "zemin": true,
+    "alan": 58560
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/dubai-cikolatasi/renk.webp?v=142c818e",
+   "harita": "gorseller/deneyim/dubai-cikolatasi/harita.webp?v=13ab94f4",
+   "normal": "gorseller/deneyim/dubai-cikolatasi/normal.webp?v=17809d4c",
+   "boyut": [
+    1600,
+    1029
+   ],
+   "kirp": [
+    113,
+    74,
+    614,
+    395
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Sütlü çikolata kabuk",
+      "en": "Milk chocolate shell",
+      "ar": "غلاف شوكولاتة بالحليب"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5098,
+      0.2987,
+      0.5641
+     ],
+     "alan": 0.4381
+    },
+    {
+     "ad": {
+      "tr": "Fıstıklı kadayıf dolgu",
+      "en": "Pistachio kadayif filling",
+      "ar": "حشوة الكنافة بالفستق"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.3648,
+      0.4861,
+      0.5499
+     ],
+     "alan": 0.025
+    },
+    {
+     "ad": {
+      "tr": "İkinci tablet",
+      "en": "Second bar",
+      "ar": "اللوح الثاني"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5,
+      0.719,
+      0.9315
+     ],
+     "alan": 0.5365
+    }
+   ]
+  }
+ },
+ "profiterol": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/profiterol/p0.webp",
+    "kutu": [
+     361,
+     269,
+     29,
+     26
+    ],
+    "capa": [
+     374,
+     279
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Antep fıstığı",
+     "en": "Pistachio",
+     "ar": "فستق حلبي"
+    },
+    "alan": 80
+   },
+   {
+    "dosya": "gorseller/deneyim/profiterol/p1.webp",
+    "kutu": [
+     235,
+     273,
+     306,
+     84
+    ],
+    "capa": [
+     387,
+     315
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Çikolata talaşı ve profiterol",
+     "en": "Chocolate shavings over choux",
+     "ar": "رقائق الشوكولاتة فوق البروفيترول"
+    },
+    "alan": 18016
+   },
+   {
+    "dosya": "gorseller/deneyim/profiterol/p2.webp",
+    "kutu": [
+     204,
+     210,
+     366,
+     253
+    ],
+    "capa": [
+     385,
+     340
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Ahşap kase",
+     "en": "Wooden bowl",
+     "ar": "وعاء خشبي"
+    },
+    "zemin": true,
+    "alan": 53616
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/profiterol/renk.webp?v=51f9bcc3",
+   "harita": "gorseller/deneyim/profiterol/harita.webp?v=a19a63e2",
+   "normal": "gorseller/deneyim/profiterol/normal.webp?v=c43de333",
+   "boyut": [
+    1236,
+    897
+   ],
+   "kirp": [
+    181,
+    187,
+    412,
+    299
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Antep fıstığı",
+      "en": "Pistachio",
+      "ar": "فستق حلبي"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.4757,
+      0.2943,
+      0.3033
+     ],
+     "alan": 0.0018
+    },
+    {
+     "ad": {
+      "tr": "Çikolata talaşı ve profiterol",
+      "en": "Chocolate shavings over choux",
+      "ar": "رقائق الشوكولاتة فوق البروفيترول"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5291,
+      0.4281,
+      0.5279
+     ],
+     "alan": 0.25
+    },
+    {
+     "ad": {
+      "tr": "Ahşap kase",
+      "en": "Wooden bowl",
+      "ar": "وعاء خشبي"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4976,
+      0.7358,
+      0.8883
+     ],
+     "alan": 0.7482
+    }
+   ]
+  }
+ },
+ "dubai-prenses": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/dubai-prenses/p0.webp",
+    "kutu": [
+     133,
+     98,
+     577,
+     350
+    ],
+    "capa": [
+     362,
+     185
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Antep fıstığı",
+     "en": "Pistachio",
+     "ar": "فستق حلبي"
+    },
+    "alan": 24528
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-prenses/p1.webp",
+    "kutu": [
+     0,
+     95,
+     768,
+     396
+    ],
+    "capa": [
+     362,
+     299
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Sütlü çikolata kaplı kek",
+     "en": "Milk chocolate coated sponge",
+     "ar": "كعكة مغطاة بشوكولاتة الحليب"
+    },
+    "zemin": true,
+    "alan": 190800
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/dubai-prenses/renk.webp?v=20ef067c",
+   "harita": "gorseller/deneyim/dubai-prenses/harita.webp?v=c8d9177a",
+   "normal": "gorseller/deneyim/dubai-prenses/normal.webp?v=443e73b5",
+   "boyut": [
+    1600,
+    1034
+   ],
+   "kirp": [
+    65,
+    62,
+    588,
+    380
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Antep fıstığı",
+      "en": "Pistachio",
+      "ar": "فستق حلبي"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4694,
+      0.2579,
+      0.6084
+     ],
+     "alan": 0.1953
+    },
+    {
+     "ad": {
+      "tr": "Sütlü çikolata kaplı kek",
+      "en": "Milk chocolate coated sponge",
+      "ar": "كعكة مغطاة بشوكولاتة الحليب"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4456,
+      0.5763,
+      0.7027
+     ],
+     "alan": 0.8035
+    }
+   ]
+  }
+ },
+ "cilekli-cheesecake": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/cilekli-cheesecake/p0.webp",
+    "kutu": [
+     201,
+     102,
+     380,
+     228
+    ],
+    "capa": [
+     401,
+     206
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Çilek sos ve taze çilek",
+     "en": "Strawberry sauce and fresh strawberries",
+     "ar": "صلصة الفراولة وفراولة طازجة"
+    },
+    "alan": 45936
+   },
+   {
+    "dosya": "gorseller/deneyim/cilekli-cheesecake/p1.webp",
+    "kutu": [
+     197,
+     191,
+     388,
+     247
+    ],
+    "capa": [
+     374,
+     319
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Cheesecake kreması",
+     "en": "Cheesecake filling",
+     "ar": "حشوة التشيز كيك"
+    },
+    "alan": 45568
+   },
+   {
+    "dosya": "gorseller/deneyim/cilekli-cheesecake/p2.webp",
+    "kutu": [
+     202,
+     325,
+     383,
+     136
+    ],
+    "capa": [
+     370,
+     403
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Bisküvi taban",
+     "en": "Biscuit base",
+     "ar": "قاعدة البسكويت"
+    },
+    "zemin": true,
+    "alan": 6144
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/cilekli-cheesecake/renk.webp?v=ac02b68d",
+   "harita": "gorseller/deneyim/cilekli-cheesecake/harita.webp?v=ec30144f",
+   "normal": "gorseller/deneyim/cilekli-cheesecake/normal.webp?v=c02e1b5c",
+   "boyut": [
+    1296,
+    1215
+   ],
+   "kirp": [
+    173,
+    79,
+    432,
+    405
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Çilek sos ve taze çilek",
+      "en": "Strawberry sauce and fresh strawberries",
+      "ar": "صلصة الفراولة وفراولة طازجة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5625,
+      0.3679,
+      0.7882
+     ],
+     "alan": 0.4665
+    },
+    {
+     "ad": {
+      "tr": "Cheesecake kreması",
+      "en": "Cheesecake filling",
+      "ar": "حشوة التشيز كيك"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4398,
+      0.6988,
+      0.6882
+     ],
+     "alan": 0.4686
+    },
+    {
+     "ad": {
+      "tr": "Bisküvi taban",
+      "en": "Biscuit base",
+      "ar": "قاعدة البسكويت"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4259,
+      0.8741,
+      0.2987
+     ],
+     "alan": 0.0643
+    }
+   ]
+  }
+ },
+ "red-velvet": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/red-velvet/p0.webp",
+    "kutu": [
+     343,
+     200,
+     69,
+     40
+    ],
+    "capa": [
+     383,
+     220
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Antep fıstığı",
+     "en": "Pistachio",
+     "ar": "فستق حلبي"
+    },
+    "alan": 1264
+   },
+   {
+    "dosya": "gorseller/deneyim/red-velvet/p1.webp",
+    "kutu": [
+     255,
+     166,
+     295,
+     139
+    ],
+    "capa": [
+     393,
+     241
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Red velvet kırıntısı",
+     "en": "Red velvet crumbs",
+     "ar": "فتات ريد فيلفيت"
+    },
+    "alan": 28512
+   },
+   {
+    "dosya": "gorseller/deneyim/red-velvet/p2.webp",
+    "kutu": [
+     255,
+     281,
+     295,
+     90
+    ],
+    "capa": [
+     372,
+     320
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Krem peynirli krema",
+     "en": "Cream cheese frosting",
+     "ar": "كريمة الجبن"
+    },
+    "alan": 10896,
+    "yuz": {
+     "dosya": "gorseller/deneyim/red-velvet/y2.webp",
+     "kutu": [
+      259,
+      176,
+      289,
+      129
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/red-velvet/p3.webp",
+    "kutu": [
+     132,
+     227,
+     502,
+     224
+    ],
+    "capa": [
+     424,
+     354
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Red velvet kek",
+     "en": "Red velvet sponge",
+     "ar": "كعكة ريد فيلفيت"
+    },
+    "zemin": true,
+    "alan": 12432
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/red-velvet/renk.webp?v=404e3b15",
+   "harita": "gorseller/deneyim/red-velvet/harita.webp?v=ce3c98f9",
+   "normal": "gorseller/deneyim/red-velvet/normal.webp?v=91864a9b",
+   "boyut": [
+    993,
+    777
+   ],
+   "kirp": [
+    235,
+    149,
+    331,
+    259
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Antep fıstığı",
+      "en": "Pistachio",
+      "ar": "فستق حلبي"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.4653,
+      0.2703,
+      0.4262
+     ],
+     "alan": 0.0256
+    },
+    {
+     "ad": {
+      "tr": "Red velvet kırıntısı",
+      "en": "Red velvet crumbs",
+      "ar": "فتات ريد فيلفيت"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.6707,
+      0.3668,
+      0.6214
+     ],
+     "alan": 0.572
+    },
+    {
+     "ad": {
+      "tr": "Krem peynirli krema",
+      "en": "Cream cheese frosting",
+      "ar": "كريمة الجبن"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4018,
+      0.6448,
+      0.8217
+     ],
+     "alan": 0.217
+    },
+    {
+     "ad": {
+      "tr": "Red velvet kek",
+      "en": "Red velvet sponge",
+      "ar": "كعكة ريد فيلفيت"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5287,
+      0.7683,
+      0.567
+     ],
+     "alan": 0.1823
+    }
+   ]
+  }
+ },
+ "tiramisu": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/tiramisu/p0.webp",
+    "kutu": [
+     222,
+     203,
+     325,
+     53
+    ],
+    "capa": [
+     380,
+     230
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Kakao",
+     "en": "Cocoa powder",
+     "ar": "مسحوق الكاكاو"
+    },
+    "alan": 11088
+   },
+   {
+    "dosya": "gorseller/deneyim/tiramisu/p1.webp",
+    "kutu": [
+     222,
+     239,
+     325,
+     105
+    ],
+    "capa": [
+     389,
+     291
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Mascarpone kreması ve kedidili",
+     "en": "Mascarpone cream and ladyfingers",
+     "ar": "كريمة الماسكاربوني وأصابع السيدة"
+    },
+    "alan": 26320,
+    "yuz": {
+     "dosya": "gorseller/deneyim/tiramisu/y1.webp",
+     "kutu": [
+      223,
+      207,
+      323,
+      49
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/tiramisu/p2.webp",
+    "kutu": [
+     148,
+     231,
+     483,
+     220
+    ],
+    "capa": [
+     373,
+     354
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Kahveli kakaolu taban",
+     "en": "Coffee-soaked cocoa base",
+     "ar": "قاعدة الكاكاو بالقهوة"
+    },
+    "zemin": true,
+    "alan": 13456,
+    "yuz": {
+     "dosya": "gorseller/deneyim/tiramisu/y2.webp",
+     "kutu": [
+      224,
+      291,
+      322,
+      53
+     ]
+    }
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/tiramisu/renk.webp?v=bc8c75ea",
+   "harita": "gorseller/deneyim/tiramisu/harita.webp?v=1322c32c",
+   "normal": "gorseller/deneyim/tiramisu/normal.webp?v=695b437d",
+   "boyut": [
+    1110,
+    666
+   ],
+   "kirp": [
+    203,
+    185,
+    370,
+    222
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Kakao",
+      "en": "Cocoa powder",
+      "ar": "مسحوق الكاكاو"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.4784,
+      0.2072,
+      0.3199
+     ],
+     "alan": 0.2247
+    },
+    {
+     "ad": {
+      "tr": "Mascarpone kreması ve kedidili",
+      "en": "Mascarpone cream and ladyfingers",
+      "ar": "كريمة الماسكاربوني وأصابع السيدة"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5081,
+      0.4955,
+      0.7477
+     ],
+     "alan": 0.5275
+    },
+    {
+     "ad": {
+      "tr": "Kahveli kakaolu taban",
+      "en": "Coffee-soaked cocoa base",
+      "ar": "قاعدة الكاكاو بالقهوة"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5135,
+      0.7748,
+      0.4824
+     ],
+     "alan": 0.2276
+    }
+   ]
+  }
+ },
+ "dubai-magnolya": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/dubai-magnolya/p0.webp",
+    "kutu": [
+     242,
+     156,
+     266,
+     100
+    ],
+    "capa": [
+     370,
+     205
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Çikolatalı krema ve fıstık",
+     "en": "Chocolate cream and pistachio",
+     "ar": "كريمة الشوكولاتة والفستق"
+    },
+    "alan": 17872
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-magnolya/p1.webp",
+    "kutu": [
+     249,
+     223,
+     264,
+     82
+    ],
+    "capa": [
+     398,
+     265
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Magnolya kreması",
+     "en": "Magnolia cream",
+     "ar": "كريمة الماغنوليا"
+    },
+    "alan": 11840,
+    "yuz": {
+     "dosya": "gorseller/deneyim/dubai-magnolya/y1.webp",
+     "kutu": [
+      250,
+      200,
+      259,
+      79
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-magnolya/p2.webp",
+    "kutu": [
+     239,
+     256,
+     274,
+     74
+    ],
+    "capa": [
+     324,
+     299
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Fıstıklı kadayıf",
+     "en": "Pistachio kadayif",
+     "ar": "كنافة بالفستق"
+    },
+    "alan": 6544,
+    "yuz": {
+     "dosya": "gorseller/deneyim/dubai-magnolya/y2.webp",
+     "kutu": [
+      243,
+      255,
+      266,
+      50
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/dubai-magnolya/p3.webp",
+    "kutu": [
+     153,
+     275,
+     451,
+     175
+    ],
+    "capa": [
+     382,
+     349
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Kakaolu kek",
+     "en": "Cocoa sponge",
+     "ar": "كعكة الكاكاو"
+    },
+    "zemin": true,
+    "alan": 18464,
+    "yuz": {
+     "dosya": "gorseller/deneyim/dubai-magnolya/y3.webp",
+     "kutu": [
+      243,
+      275,
+      266,
+      55
+     ]
+    }
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/dubai-magnolya/renk.webp?v=d164aa3f",
+   "harita": "gorseller/deneyim/dubai-magnolya/harita.webp?v=64c1c45a",
+   "normal": "gorseller/deneyim/dubai-magnolya/normal.webp?v=f44d16ef",
+   "boyut": [
+    885,
+    819
+   ],
+   "kirp": [
+    227,
+    144,
+    295,
+    273
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Çikolatalı krema ve fıstık",
+      "en": "Chocolate cream and pistachio",
+      "ar": "كريمة الشوكولاتة والفستق"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.4847,
+      0.2308,
+      0.7146
+     ],
+     "alan": 0.3505
+    },
+    {
+     "ad": {
+      "tr": "Magnolya kreması",
+      "en": "Magnolia cream",
+      "ar": "كريمة الماغنوليا"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5797,
+      0.4725,
+      0.6374
+     ],
+     "alan": 0.2426
+    },
+    {
+     "ad": {
+      "tr": "Fıstıklı kadayıf",
+      "en": "Pistachio kadayif",
+      "ar": "كنافة بالفستق"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.3492,
+      0.5861,
+      0.7274
+     ],
+     "alan": 0.1151
+    },
+    {
+     "ad": {
+      "tr": "Kakaolu kek",
+      "en": "Cocoa sponge",
+      "ar": "كعكة الكاكاو"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5458,
+      0.7546,
+      0.4416
+     ],
+     "alan": 0.2887
+    }
+   ]
+  }
+ },
+ "cikolata-marlenka": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p0.webp",
+    "kutu": [
+     267,
+     172,
+     283,
+     61
+    ],
+    "capa": [
+     379,
+     206
+    ],
+    "kat": 6,
+    "ad": {
+     "tr": "Fındık ve kek kırıntısı",
+     "en": "Hazelnut and sponge crumbs",
+     "ar": "فتات البندق والكعك"
+    },
+    "alan": 8448
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p1.webp",
+    "kutu": [
+     253,
+     217,
+     299,
+     45
+    ],
+    "capa": [
+     411,
+     238
+    ],
+    "kat": 5,
+    "ad": {
+     "tr": "Çikolata kaplama",
+     "en": "Chocolate glaze",
+     "ar": "طبقة الشوكولاتة"
+    },
+    "alan": 7440,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y1.webp",
+     "kutu": [
+      266,
+      170,
+      286,
+      78
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p2.webp",
+    "kutu": [
+     253,
+     245,
+     291,
+     39
+    ],
+    "capa": [
+     399,
+     262
+    ],
+    "kat": 4,
+    "ad": {
+     "tr": "Kremalı dolgu ve kakaolu kek",
+     "en": "Cream filling and cocoa sponge",
+     "ar": "حشوة الكريمة وكعكة الكاكاو"
+    },
+    "grup": "cm_kat",
+    "alan": 5952,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y2.webp",
+     "kutu": [
+      269,
+      197,
+      275,
+      65
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p3.webp",
+    "kutu": [
+     251,
+     266,
+     288,
+     38
+    ],
+    "capa": [
+     398,
+     286
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Kremalı dolgu ve kakaolu kek",
+     "en": "Cream filling and cocoa sponge",
+     "ar": "حشوة الكريمة وكعكة الكاكاو"
+    },
+    "grup": "cm_kat",
+    "alan": 6192,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y3.webp",
+     "kutu": [
+      268,
+      220,
+      270,
+      66
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p4.webp",
+    "kutu": [
+     252,
+     290,
+     285,
+     40
+    ],
+    "capa": [
+     388,
+     310
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Kremalı dolgu ve kakaolu kek",
+     "en": "Cream filling and cocoa sponge",
+     "ar": "حشوة الكريمة وكعكة الكاكاو"
+    },
+    "grup": "cm_kat",
+    "alan": 6352,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y4.webp",
+     "kutu": [
+      269,
+      244,
+      268,
+      60
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p5.webp",
+    "kutu": [
+     251,
+     309,
+     291,
+     44
+    ],
+    "capa": [
+     401,
+     333
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Kremalı dolgu ve kakaolu kek",
+     "en": "Cream filling and cocoa sponge",
+     "ar": "حشوة الكريمة وكعكة الكاكاو"
+    },
+    "grup": "cm_kat",
+    "alan": 5488,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y5.webp",
+     "kutu": [
+      270,
+      269,
+      272,
+      61
+     ]
+    }
+   },
+   {
+    "dosya": "gorseller/deneyim/cikolata-marlenka/p6.webp",
+    "kutu": [
+     94,
+     209,
+     593,
+     264
+    ],
+    "capa": [
+     366,
+     358
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Kakaolu ballı kek taban",
+     "en": "Cocoa honey sponge base",
+     "ar": "قاعدة كعكة العسل بالكاكاو"
+    },
+    "zemin": true,
+    "alan": 7184,
+    "yuz": {
+     "dosya": "gorseller/deneyim/cikolata-marlenka/y6.webp",
+     "kutu": [
+      268,
+      288,
+      265,
+      65
+     ]
+    }
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/cikolata-marlenka/renk.webp?v=bec5faa7",
+   "harita": "gorseller/deneyim/cikolata-marlenka/harita.webp?v=5602f986",
+   "normal": "gorseller/deneyim/cikolata-marlenka/normal.webp?v=b74dff0c",
+   "boyut": [
+    1011,
+    744
+   ],
+   "kirp": [
+    233,
+    155,
+    337,
+    248
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Fındık ve kek kırıntısı",
+      "en": "Hazelnut and sponge crumbs",
+      "ar": "فتات البندق والكعك"
+     },
+     "adet": 1,
+     "kat": 6,
+     "capa": [
+      0.4392,
+      0.1976,
+      0.3009
+     ],
+     "alan": 0.1773
+    },
+    {
+     "ad": {
+      "tr": "Çikolata kaplama",
+      "en": "Chocolate glaze",
+      "ar": "طبقة الشوكولاتة"
+     },
+     "adet": 1,
+     "kat": 5,
+     "capa": [
+      0.5341,
+      0.3306,
+      0.6909
+     ],
+     "alan": 0.1593
+    },
+    {
+     "ad": {
+      "tr": "Kremalı dolgu ve kakaolu kek",
+      "en": "Cream filling and cocoa sponge",
+      "ar": "حشوة الكريمة وكعكة الكاكاو"
+     },
+     "adet": 4,
+     "kat": 4,
+     "capa": [
+      0.4837,
+      0.5766,
+      0.5394
+     ],
+     "alan": 0.5208
+    },
+    {
+     "ad": {
+      "tr": "Kakaolu ballı kek taban",
+      "en": "Cocoa honey sponge base",
+      "ar": "قاعدة كعكة العسل بالكاكاو"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.3828,
+      0.8185,
+      0.4522
+     ],
+     "alan": 0.1417
+    }
+   ]
+  }
+ },
+ "snickers": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/snickers/p0.webp",
+    "kutu": [
+     249,
+     308,
+     262,
+     101
+    ],
+    "capa": [
+     366,
+     373
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Yer fıstığı",
+     "en": "Peanuts",
+     "ar": "فول سوداني"
+    },
+    "ileri": 1,
+    "alan": 7856
+   },
+   {
+    "dosya": "gorseller/deneyim/snickers/p1.webp",
+    "kutu": [
+     249,
+     208,
+     263,
+     201
+    ],
+    "capa": [
+     380,
+     295
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Fıstıklı sütlü çikolata kubbe",
+     "en": "Peanut milk chocolate dome",
+     "ar": "قبة شوكولاتة بالحليب والفول السوداني"
+    },
+    "zemin": true,
+    "alan": 31408
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/snickers/renk.webp?v=48ca8786",
+   "harita": "gorseller/deneyim/snickers/harita.webp?v=6bf7f805",
+   "normal": "gorseller/deneyim/snickers/normal.webp?v=7536c440",
+   "boyut": [
+    885,
+    699
+   ],
+   "kirp": [
+    233,
+    192,
+    295,
+    233
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Yer fıstığı",
+      "en": "Peanuts",
+      "ar": "فول سوداني"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4203,
+      0.8283,
+      0.6958
+     ],
+     "alan": 0.2034
+    },
+    {
+     "ad": {
+      "tr": "Fıstıklı sütlü çikolata kubbe",
+      "en": "Peanut milk chocolate dome",
+      "ar": "قبة شوكولاتة بالحليب والفول السوداني"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5017,
+      0.4206,
+      0.9804
+     ],
+     "alan": 0.7957
+    }
+   ]
+  }
+ },
+ "frambuaz-pasta": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "yan",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/frambuaz-pasta/p0.webp",
+    "kutu": [
+     323,
+     251,
+     153,
+     46
+    ],
+    "capa": [
+     399,
+     273
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Frambuaz kırıntısı",
+     "en": "Raspberry crumble",
+     "ar": "فتات التوت"
+    },
+    "alan": 4352
+   },
+   {
+    "dosya": "gorseller/deneyim/frambuaz-pasta/p1.webp",
+    "kutu": [
+     108,
+     239,
+     570,
+     242
+    ],
+    "capa": [
+     393,
+     368
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Parlak frambuaz glaze ve mus",
+     "en": "Glossy raspberry glaze and mousse",
+     "ar": "موس التوت بطلاء لامع"
+    },
+    "zemin": true,
+    "alan": 93888
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/frambuaz-pasta/renk.webp?v=e41dc5f2",
+   "harita": "gorseller/deneyim/frambuaz-pasta/harita.webp?v=d867869c",
+   "normal": "gorseller/deneyim/frambuaz-pasta/normal.webp?v=58a662a2",
+   "boyut": [
+    894,
+    657
+   ],
+   "kirp": [
+    238,
+    224,
+    298,
+    219
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Frambuaz kırıntısı",
+      "en": "Raspberry crumble",
+      "ar": "فتات التوت"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5403,
+      0.2237,
+      0.4072
+     ],
+     "alan": 0.1172
+    },
+    {
+     "ad": {
+      "tr": "Parlak frambuaz glaze ve mus",
+      "en": "Glossy raspberry glaze and mousse",
+      "ar": "موس التوت بطلاء لامع"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4732,
+      0.6027,
+      0.8389
+     ],
+     "alan": 0.8828
+    }
+   ]
+  }
+ },
+ "kova-waflle": {
+  "boyut": [
+   768,
+   512
+  ],
+  "gorunum": "ust",
+  "parcalar": [
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p0.webp",
+    "kutu": [
+     126,
+     0,
+     544,
+     512
+    ],
+    "capa": [
+     384,
+     213
+    ],
+    "kat": 5,
+    "ad": {
+     "tr": "Renkli şeker",
+     "en": "Sprinkles",
+     "ar": "حلوى ملونة"
+    },
+    "alan": 9360
+   },
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p1.webp",
+    "kutu": [
+     157,
+     36,
+     474,
+     410
+    ],
+    "capa": [
+     431,
+     208
+    ],
+    "kat": 4,
+    "ad": {
+     "tr": "Antep fıstığı",
+     "en": "Pistachio",
+     "ar": "فستق حلبي"
+    },
+    "alan": 4192
+   },
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p2.webp",
+    "kutu": [
+     88,
+     0,
+     630,
+     512
+    ],
+    "capa": [
+     398,
+     216
+    ],
+    "kat": 2,
+    "ad": {
+     "tr": "Taze çilek",
+     "en": "Fresh strawberries",
+     "ar": "فراولة طازجة"
+    },
+    "alan": 22400
+   },
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p3.webp",
+    "kutu": [
+     79,
+     0,
+     637,
+     512
+    ],
+    "capa": [
+     377,
+     264
+    ],
+    "kat": 3,
+    "ad": {
+     "tr": "Beyaz çikolata sos",
+     "en": "White chocolate sauce",
+     "ar": "صلصة الشوكولاتة البيضاء"
+    },
+    "alan": 34048
+   },
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p4.webp",
+    "kutu": [
+     58,
+     0,
+     667,
+     512
+    ],
+    "capa": [
+     389,
+     264
+    ],
+    "kat": 1,
+    "ad": {
+     "tr": "Waffle parçaları ve sütlü çikolata",
+     "en": "Waffle pieces in milk chocolate",
+     "ar": "قطع الوافل بشوكولاتة الحليب"
+    },
+    "alan": 191792
+   },
+   {
+    "dosya": "gorseller/deneyim/kova-waflle/p5.webp",
+    "kutu": [
+     22,
+     0,
+     705,
+     512
+    ],
+    "capa": [
+     277,
+     257
+    ],
+    "kat": 0,
+    "ad": {
+     "tr": "Kova",
+     "en": "Bucket",
+     "ar": "الدلو"
+    },
+    "zemin": true,
+    "alan": 46128
+   }
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/kova-waflle/renk.webp?v=c9bb9f9f",
+   "harita": "gorseller/deneyim/kova-waflle/harita.webp?v=f6ceb26a",
+   "normal": "gorseller/deneyim/kova-waflle/normal.webp?v=ae90d79a",
+   "boyut": [
+    1584,
+    1536
+   ],
+   "kirp": [
+    110,
+    0,
+    528,
+    512
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Renkli şeker",
+      "en": "Sprinkles",
+      "ar": "حلوى ملونة"
+     },
+     "adet": 1,
+     "kat": 5,
+     "capa": [
+      0.4962,
+      0.4688,
+      0.8889
+     ],
+     "alan": 0.052
+    },
+    {
+     "ad": {
+      "tr": "Antep fıstığı",
+      "en": "Pistachio",
+      "ar": "فستق حلبي"
+     },
+     "adet": 1,
+     "kat": 4,
+     "capa": [
+      0.5436,
+      0.416,
+      0.853
+     ],
+     "alan": 0.0267
+    },
+    {
+     "ad": {
+      "tr": "Beyaz çikolata sos",
+      "en": "White chocolate sauce",
+      "ar": "صلصة الشوكولاتة البيضاء"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.4489,
+      0.5039,
+      0.8879
+     ],
+     "alan": 0.1104
+    },
+    {
+     "ad": {
+      "tr": "Taze çilek",
+      "en": "Fresh strawberries",
+      "ar": "فراولة طازجة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.6061,
+      0.3809,
+      0.7792
+     ],
+     "alan": 0.0666
+    },
+    {
+     "ad": {
+      "tr": "Waffle parçaları ve sütlü çikolata",
+      "en": "Waffle pieces in milk chocolate",
+      "ar": "قطع الوافل بشوكولاتة الحليب"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.5038,
+      0.5137,
+      0.8907
+     ],
+     "alan": 0.7453
+    },
+    {
+     "ad": {
+      "tr": "Kova",
+      "en": "Bucket",
+      "ar": "الدلو"
+     },
+     "adet": 1,
+     "kat": 0,
+     "alan": 0.0
+    }
+   ],
+   "egim": -48,
+   "model": {
+    "aci": 32
+   }
+  }
+ },
+ "tahinli-muhallebi": {
+  "boyut": [
+   1200,
+   800
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/tahinli-muhallebi/renk.webp?v=8087d8f8",
+   "harita": "gorseller/deneyim/tahinli-muhallebi/harita.webp?v=a8dd011b",
+   "normal": "gorseller/deneyim/tahinli-muhallebi/normal.webp?v=5595cb34",
+   "boyut": [
+    1600,
+    1592
+   ],
+   "kirp": [
+    265,
+    110,
+    580,
+    577
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Ceviz",
+      "en": "Walnuts",
+      "ar": "جوز"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5052,
+      0.2669,
+      0.3585
+     ],
+     "alan": 0.1641
+    },
+    {
+     "ad": {
+      "tr": "Tahin",
+      "en": "Tahini",
+      "ar": "طحينة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.4983,
+      0.4645,
+      0.8216
+     ],
+     "alan": 0.4012
+    },
+    {
+     "ad": {
+      "tr": "Süt ve labneli muhallebi, cam kasede",
+      "en": "Milk and labneh pudding in a glass bowl",
+      "ar": "مهلبية الحليب واللبنة في وعاء زجاجي"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.481,
+      0.7314,
+      0.4919
+     ],
+     "alan": 0.4346
+    }
+   ]
+  }
+ },
+ "lotuslu-pasta": {
+  "boyut": [
+   1200,
+   800
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/lotuslu-pasta/renk.webp?v=302e2917",
+   "harita": "gorseller/deneyim/lotuslu-pasta/harita.webp?v=952fd968",
+   "normal": "gorseller/deneyim/lotuslu-pasta/normal.webp?v=6cb469b2",
+   "boyut": [
+    1600,
+    1352
+   ],
+   "kirp": [
+    251,
+    86,
+    652,
+    551
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Lotus bisküvi",
+      "en": "Lotus biscuit",
+      "ar": "بسكويت اللوتس"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5445,
+      0.2142,
+      0.5064
+     ],
+     "alan": 0.1779
+    },
+    {
+     "ad": {
+      "tr": "Lotus bisküvi kırıntısı",
+      "en": "Lotus biscuit crumbs",
+      "ar": "فتات بسكويت اللوتس"
+     },
+     "adet": 1,
+     "kat": 1,
+     "capa": [
+      0.4923,
+      0.8385,
+      0.3707
+     ],
+     "alan": 0.1433
+    },
+    {
+     "ad": {
+      "tr": "Lotus kreması kaplama",
+      "en": "Lotus cream glaze",
+      "ar": "طبقة كريمة اللوتس"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.4647,
+      0.5481,
+      0.9221
+     ],
+     "alan": 0.6788
+    }
+   ]
+  }
+ },
+ "krokanli-pasta": {
+  "boyut": [
+   1200,
+   800
+  ],
+  "rolyef": {
+   "renk": "gorseller/deneyim/krokanli-pasta/renk.webp?v=d26a38d0",
+   "harita": "gorseller/deneyim/krokanli-pasta/harita.webp?v=7bbf66a7",
+   "normal": "gorseller/deneyim/krokanli-pasta/normal.webp?v=072092b1",
+   "boyut": [
+    1600,
+    1382
+   ],
+   "kirp": [
+    172,
+    106,
+    734,
+    634
+   ],
+   "derinlik": 0.2,
+   "katmanlar": [
+    {
+     "ad": {
+      "tr": "Krokan",
+      "en": "Hazelnut brittle",
+      "ar": "كروكان البندق"
+     },
+     "adet": 1,
+     "kat": 3,
+     "capa": [
+      0.5095,
+      0.205,
+      0.5361
+     ],
+     "alan": 0.1109
+    },
+    {
+     "ad": {
+      "tr": "Çikolata talaşı",
+      "en": "Chocolate shavings",
+      "ar": "رقائق الشوكولاتة"
+     },
+     "adet": 1,
+     "kat": 2,
+     "capa": [
+      0.5095,
+      0.4117,
+      0.7485
+     ],
+     "alan": 0.2756
+    },
+    {
+     "ad": {
+      "tr": "Çikolata ganaj kaplama",
+      "en": "Chocolate ganache coating",
+      "ar": "طبقة غاناش الشوكولاتة"
+     },
+     "adet": 1,
+     "kat": 0,
+     "capa": [
+      0.5068,
+      0.5789,
+      0.9913
+     ],
+     "alan": 0.6128
+    }
+   ]
+  }
+ }
+}
