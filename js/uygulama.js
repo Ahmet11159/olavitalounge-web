@@ -15,6 +15,7 @@ const METIN = {
     sonFiyat: (t) => `Son fiyat güncellemesi: ${t}.`,
     menuAd: { yiyecek: 'Yiyecek', icecek: 'İçecek', tatli: 'Tatlı', nargile: 'Nargile', ekstra: 'Ekstralar', fincan: 'Fincanlar' },
     fincanKart: 'Koleksiyon', fincanAc: (n) => `Fincanlar: ${n} model, 3D koleksiyon sayfasını aç`, navFincan: 'Fincanlar',
+    yakindaBaslik: 'Sistem geliştirmesi yapılıyor', yakindaMetin: "Kısa süre içerisinde hizmetinizdeyiz. Fincan modellerini incelemek için Arzuhal Züccaciye'nin Instagram hesabını ziyaret edebilir veya WhatsApp üzerinden ulaşabilirsiniz.", yakindaIg: 'Arzuhal Züccaciye Instagram',
     urunSayisi: (n) => `${n} ürün`, kategoriler: 'Kategoriler',
     aramaEtiket: 'Menüde ara', aramaYer: 'Ara: latte, burger, tiramisu…', temizle: 'Aramayı temizle',
     sonuc: (n, q) => `“${q}” için ${n} sonuç`, sonucYok: (q) => `“${q}” ile eşleşen bir şey bulamadık.`,
@@ -50,6 +51,7 @@ const METIN = {
     sonFiyat: (t) => `Prices last updated ${t}.`,
     menuAd: { yiyecek: 'Food', icecek: 'Drinks', tatli: 'Desserts', nargile: 'Hookah', ekstra: 'Extras', fincan: 'Cups' },
     fincanKart: 'Collection', fincanAc: (n) => `Cups: ${n} models, open the 3D collection page`, navFincan: 'Cups',
+    yakindaBaslik: 'This section is being developed', yakindaMetin: "We'll be with you shortly. To see the cup models, visit Arzuhal Züccaciye on Instagram or reach them on WhatsApp.", yakindaIg: 'Arzuhal Züccaciye on Instagram',
     urunSayisi: (n) => `${n} items`, kategoriler: 'Categories',
     aramaEtiket: 'Search the menu', aramaYer: 'Search: latte, burger, tiramisu…', temizle: 'Clear search',
     sonuc: (n, q) => `${n} results for “${q}”`, sonucYok: (q) => `Nothing matches “${q}”.`,
@@ -85,6 +87,7 @@ const METIN = {
     sonFiyat: (t) => `آخر تحديث للأسعار: ${t}.`,
     menuAd: { yiyecek: 'الطعام', icecek: 'المشروبات', tatli: 'الحلويات', nargile: 'الشيشة', ekstra: 'إضافات', fincan: 'الفناجين' },
     fincanKart: 'المجموعة', fincanAc: (n) => `الفناجين: ${n} موديل، افتح صفحة المجموعة`, navFincan: 'الفناجين',
+    yakindaBaslik: 'القسم قيد التطوير', yakindaMetin: 'سنكون في خدمتكم قريبًا. لمشاهدة موديلات الفناجين يمكنكم زيارة حساب Arzuhal Züccaciye على إنستغرام أو التواصل عبر واتساب.', yakindaIg: 'Arzuhal Züccaciye على إنستغرام',
     urunSayisi: (n) => `${n} صنف`, kategoriler: 'الفئات',
     aramaEtiket: 'ابحث في القائمة', aramaYer: 'ابحث: لاتيه، برجر، تيراميسو…', temizle: 'مسح البحث',
     sonuc: (n, q) => `${n} نتيجة لـ «${q}»`, sonucYok: (q) => `لا توجد نتائج لـ «${q}».`,
@@ -196,6 +199,36 @@ const sureMetni = (s) => {
 };
 const kaloriMetni = (s) => { const m = String(s).match(/\d+/); return m ? t('kalori', sayi(+m[0])) : s; };
 const waLink = (metin) => `https://wa.me/${WA_NO}?text=${encodeURIComponent(metin)}`;
+
+// Fincanlar sayfası şimdilik kapalı (fiyatlar güncel değil; kullanıcı isteği, 15 Aralık 2026):
+// sayfaya giden her bağlantı yerine "geliştiriliyor" penceresi açılır. Açmak için false yap.
+const FINCAN_KAPALI = true;
+const fincanSayfasi = (href) => /^\/?fincanlar\//.test(href || '');
+function fincanYakinda() {
+  const d = document.querySelector('.yakinda');
+  if (!d || d.open) return;
+  d.showModal();
+  document.body.classList.add('kilitli');
+}
+function fincanYakindaKapat() {
+  const d = document.querySelector('.yakinda');
+  if (!d?.open) return;
+  d.close();
+}
+if (FINCAN_KAPALI) {
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || !fincanSayfasi(a.getAttribute('href'))) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    fincanYakinda();
+  }, true);
+  {
+    const d = document.querySelector('.yakinda');
+    d?.addEventListener('close', () => { if (!document.querySelector('.urun-pencere[open]')) document.body.classList.remove('kilitli'); });
+    d?.addEventListener('click', (e) => { if (e.target === d || e.target.closest('.yakinda-kapat')) fincanYakindaKapat(); });
+  }
+}
 const urun = (anahtar) => durum.d3.get(anahtar)?.u;
 const ucBoyutVar = (u) => !!(u?.d3 && TARIFLER[u.d3]);
 const menuBul = (k) => durum.veri.menuler.find((m) => m.anahtar === k);
@@ -594,7 +627,7 @@ const P = {};
 function urunAc(id, { dugme = null, gecmis = true } = {}) {
   const x = durum.urunler.get(+id);
   if (!x) return;
-  if (x.u.sayfa) { location.href = x.u.sayfa; return; }
+  if (x.u.sayfa) { if (FINCAN_KAPALI && fincanSayfasi(x.u.sayfa)) fincanYakinda(); else location.href = x.u.sayfa; return; }
   durum.pencere = x.u.id;
   if (dugme) durum.pencereDonus = dugme;
   urunDoldur(x.u.id);
@@ -1188,6 +1221,11 @@ function hashUygula({ ilk = false } = {}) {
     return;
   }
   if (P.kok.open) pencereyiKapat();
+  if (FINCAN_KAPALI && (h === '#fincanlar' || (mk && fincanSayfasi(menuBul(mk)?.sayfa)))) {
+    history.replaceState(null, '', location.pathname + location.search);
+    requestAnimationFrame(() => { document.getElementById('menu').scrollIntoView(); fincanYakinda(); });
+    return;
+  }
   if (mk && menuBul(mk)?.sayfa) { location.replace(menuBul(mk).sayfa); return; }
   if (mk && menuBul(mk)) {
     menuSec(mk, { kaydir: false });

@@ -41,7 +41,7 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="preload" href="veri/menu.json?v=20261214b" as="fetch" crossorigin>
-  <link rel="stylesheet" href="css/site.css?v=20261214a">
+  <link rel="stylesheet" href="css/site.css?v=20261215a">
   <script type="importmap">
   {
     "imports": {
@@ -238,6 +238,18 @@
   </a>
 
   <!-- ürün ayrıntısı -->
+  <dialog class="yakinda" aria-labelledby="yakinda-baslik">
+    <div class="yakinda-ic">
+      <button type="button" class="urun-kapat yakinda-kapat" data-t-aria="kapat" aria-label="Kapat"><svg aria-hidden="true"><use href="#i-kapat"/></svg></button>
+      <p class="yakinda-ust" data-t="navFincan">Fincanlar</p>
+      <h2 id="yakinda-baslik" class="yakinda-baslik" data-t="yakindaBaslik">Sistem geliştirmesi yapılıyor</h2>
+      <p class="yakinda-metin" data-t="yakindaMetin"></p>
+      <div class="yakinda-dugmeler">
+        <a class="dugme koyu" href="https://www.instagram.com/arzuhal_zuccaciye/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span data-t="yakindaIg">Instagram</span></a>
+        <a class="dugme cizgili" href="https://wa.me/905495990121" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+      </div>
+    </div>
+  </dialog>
   <dialog class="urun-pencere" aria-labelledby="urun-ad">
     <div class="urun-pencere-ic">
       <button type="button" class="urun-kapat" data-t-aria="kapat" aria-label="Kapat"><svg aria-hidden="true"><use href="#i-kapat"/></svg></button>
@@ -299,6 +311,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/uygulama.js?v=20261214b"></script>
+  <script type="module" src="js/uygulama.js?v=20261215a"></script>
 </body>
 </html>
