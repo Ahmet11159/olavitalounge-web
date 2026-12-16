@@ -741,6 +741,46 @@ function pencereyiKapat() {
   if (sakin) bitir(); else setTimeout(bitir, 220);
 }
 
+// Telefonda alttan açılan ürün sayfası: aşağı çekince kapanır. Yalnız içerik en üstteyken
+// (scrollTop 0) aşağı sürükleme sayfayı taşır; yukarı ya da içerik kaydırılmışken normal kaydırma.
+function pencereSurukle() {
+  const dar = matchMedia('(max-width: 899px)');
+  let y0 = 0, t0 = 0, dy = 0, aday = false, surukle = false;
+  P.kok.addEventListener('touchstart', (e) => {
+    if (!dar.matches || e.touches.length !== 1 || P.kok.classList.contains('kapaniyor')) { aday = false; return; }
+    y0 = e.touches[0].clientY; t0 = performance.now(); dy = 0; surukle = false;
+    aday = P.ic.scrollTop <= 0;
+  }, { passive: true });
+  P.kok.addEventListener('touchmove', (e) => {
+    if (!aday) return;
+    dy = e.touches[0].clientY - y0;
+    if (!surukle) {
+      if (dy < 0 || P.ic.scrollTop > 0) { aday = false; return; }
+      if (dy < 6) return;
+      surukle = true;
+      P.kok.style.transition = 'none';
+    }
+    e.preventDefault();
+    P.kok.style.transform = `translateY(${Math.max(0, dy)}px)`;
+  }, { passive: false });
+  const birak = () => {
+    if (!surukle) { aday = false; return; }
+    surukle = false; aday = false;
+    const hiz = dy / Math.max(1, performance.now() - t0);   // px/ms
+    if (dy > Math.min(140, P.kok.offsetHeight * 0.22) || (hiz > 0.6 && dy > 40)) {
+      P.kok.style.transition = 'transform 220ms ease-in';
+      P.kok.style.transform = 'translateY(100%)';
+      setTimeout(urunKapat, 200);
+    } else {
+      P.kok.style.transition = 'transform 320ms cubic-bezier(0.22, 1, 0.36, 1)';
+      P.kok.style.transform = '';
+      setTimeout(() => { if (!surukle) P.kok.style.transition = ''; }, 340);
+    }
+  };
+  P.kok.addEventListener('touchend', birak);
+  P.kok.addEventListener('touchcancel', birak);
+}
+
 function pencedenUcBoyut(u) {
   // pencereyi kapat, fotoğrafı oradan 3D sahneye uçur; 3D geçmişte pencerenin yerini alır
   const r = P.img.getBoundingClientRect();
@@ -1281,10 +1321,12 @@ async function baslat() {
   girisDugme.addEventListener('pointerenter', motoruHazirla, { once: true });
 
   // ürün penceresi
-  $('.urun-kapat').addEventListener('click', urunKapat);
+  P.kok.querySelector('.urun-kapat').addEventListener('click', urunKapat);
+  pencereSurukle();
   P.kok.addEventListener('cancel', (e) => { e.preventDefault(); urunKapat(); });
   P.kok.addEventListener('click', (e) => { if (e.target === P.kok) urunKapat(); });
   P.kok.addEventListener('close', () => {
+    P.kok.style.transform = ''; P.kok.style.transition = '';
     document.body.classList.remove('kilitli');
     if (durum.pencere && !durum.acik) durum.pencereDonus?.isConnected && durum.pencereDonus.focus({ preventScroll: true });
     durum.pencere = null;

@@ -955,8 +955,8 @@ button.etiket { cursor: pointer; text-align: start; transition: border-color 200
   .urun-pencere.kapaniyor { animation: sayfaKapan 220ms ease-in forwards; }
   .urun-pencere-ic { grid-template-columns: 1fr; grid-template-rows: auto; max-height: 94svh; padding-bottom: env(safe-area-inset-bottom); }
   .urun-foto, .urun-galeri, .urun-govde, .urun-pencere.fotosuz .urun-govde { grid-column: 1; grid-row: auto; }
-  .urun-foto { aspect-ratio: 4 / 3; min-height: 0; }
-  .urun-foto img { max-height: none; }
+  .urun-foto { min-height: 0; }
+  .urun-foto img { display: block; height: auto; aspect-ratio: 4 / 3; max-height: none; }
   .urun-galeri { padding: 12px var(--kenar) 0; }
   .urun-govde { padding: 22px var(--kenar) 32px; }
   .urun-pencere.fotosuz .urun-govde { padding-top: 64px; }
