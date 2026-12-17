@@ -202,7 +202,7 @@ const waLink = (metin) => `https://wa.me/${WA_NO}?text=${encodeURIComponent(meti
 
 // Fincanlar sayfası şimdilik kapalı (fiyatlar güncel değil; kullanıcı isteği, 15 Aralık 2026):
 // sayfaya giden her bağlantı yerine "geliştiriliyor" penceresi açılır. Açmak için false yap.
-const FINCAN_KAPALI = true;
+const FINCAN_KAPALI = false;
 const fincanSayfasi = (href) => /^\/?fincanlar\//.test(href || '');
 function fincanYakinda() {
   const d = document.querySelector('.yakinda');

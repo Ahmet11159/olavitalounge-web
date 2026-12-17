@@ -1,0 +1,7 @@
+:HL["/fincanlar/_next/static/chunks/33-ynue4_qbqx.css","style"]
+:HC["/",""]
+:HL["https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"boncuk-kulplu-somon","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"fincan","h":131136,"c":"$Q2"}]]
+0:{"b":"TZVO_6R5eyfk8BCaFvV7G","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
